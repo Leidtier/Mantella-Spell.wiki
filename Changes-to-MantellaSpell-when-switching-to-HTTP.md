@@ -48,10 +48,10 @@ endEvent
 3. `MantellaEffectScript` calls `MantellaConversation.StartConversation(Actor[] actorsToStartConversationWith)` using the caster and the target (so player character and NPC) as the two entries for the `actorsToStartConversationWith` parameter. (`MantellaEffectScript` already ends here)
 4. `MantellaConversation` updates its internal list of participants in the conversation with the two Actors it just received for starting the conversation
 5. A strongly typed dictionary is created containing the request type, the actors and the context:
- ```javascript
+ ```json
  {
     mantella_request_type: "mantella_start_conversation",
-    mantella_actors:[
+    mantella_actors: [
         {
             mantella_actor_id: 7,
             mantella_actor_name: "Gurden",
@@ -112,16 +112,16 @@ endEvent
  The request is nearly identical to the `mantella_start_conversation` request earlier, but the request type is now `mantella_continue_conversation`
  This will again send along all actors in the conversation with their current stats and the context in its current state. **MantellaSoftware** will update its own context at once using these information (for example if a new chaarcter has joined the conversation)
 11. If receiving a `mantella_npc_talk` reply, the reply will also contain the information needed to play it. The dictionary received looks like this:
- ```JSON
+ ```json
  {
     mantella_request_type: "mantella_npc_talk",
-    mantella_npc_talk:{
+    mantella_npc_talk: {
         mantella_actor_speaker: "Lydia",
         mantella_actor_line_to_speak: "A flower? Really?",
         mantella_actor_voice_file: "Mantellaxxxx.wav", // <- This is not used at the moment
         mantella_actor_line_duration: 1.7,
-        mantella_actor_actions:[
-            Offend, Follow
+        mantella_actor_actions: [
+            "Offend", "Follow"
         ]
     }
  }
