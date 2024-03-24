@@ -48,7 +48,7 @@ endEvent
 3. `MantellaEffectScript` calls `MantellaConversation.StartConversation(Actor[] actorsToStartConversationWith)` using the caster and the target (so player character and NPC) as the two entries for the `actorsToStartConversationWith` parameter. (`MantellaEffectScript` already ends here)
 4. `MantellaConversation` updates its internal list of participants in the conversation with the two Actors it just received for starting the conversation
 5. A strongly typed dictionary is created containing the request type, the actors and the context:
- ```yaml
+ ```javascript
  {
     mantella_request_type: "mantella_start_conversation",
     mantella_actors:[
