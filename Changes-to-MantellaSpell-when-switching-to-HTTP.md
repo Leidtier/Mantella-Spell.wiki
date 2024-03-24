@@ -20,7 +20,7 @@ The central part for a conversation is now a Quest:
 - To check if a conversation is currently running, simply checking if it `IsRunning()` of the Quest should be enough:
  ```Papyrus
  MantellaConversation conversation = Quest.GetQuest("MantellaConversation") as MantellaConversation
- if(!conversation.IsRunning())
+ if(conversation.IsRunning())
     //Do something with the running conversation here 
  endIf
  ```
