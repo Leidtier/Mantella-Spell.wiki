@@ -21,7 +21,7 @@ The central part for a conversation is now a Quest:
  ```Papyrus
  MantellaConversation conversation = Quest.GetQuest("MantellaConversation") as MantellaConversation
  if(conversation.IsRunning())
-    //Do something with the running conversation here 
+    ;Do something with the running conversation here 
  endIf
  ```
 
