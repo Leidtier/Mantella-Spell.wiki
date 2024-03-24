@@ -18,7 +18,7 @@ The central part for a conversation is now a Quest:
 - The Quest is started if a conversation is started
 - The Quest is being stopped if the conversation end
 - To check if a conversation is currently running, simply checking if it `IsRunning()` of the Quest should be enough:
- ```cpp
+ ```Papyrus
  MantellaConversation conversation = Quest.GetQuest("MantellaConversation") as MantellaConversation
  if(!conversation.IsRunning())
     //Do something with the running conversation here 
@@ -32,7 +32,7 @@ The central part for a conversation is now a Quest:
 - Receiving replies from an HTTP server which will arrive in an event together with a strongly typed dictionary containing the JSON of the server reply
 
 `MantellaConversation.psc` starts out with registering for *SKSE_HTTP*s two main events in its `OnInit()`:
-```cpp
+```Papyrus
 event OnInit()    
     RegisterForModEvent("SKSE_HTTP_OnHttpReplyReceived","OnHttpReplyReceived")
     RegisterForModEvent("SKSE_HTTP_OnHttpErrorReceived","OnHttpErrorReceived")
@@ -48,7 +48,7 @@ endEvent
 3. `MantellaEffectScript` calls `MantellaConversation.StartConversation(Actor[] actorsToStartConversationWith)` using the caster and the target (so player character and NPC) as the two entries for the `actorsToStartConversationWith` parameter. (`MantellaEffectScript` already ends here)
 4. `MantellaConversation` updates its internal list of participants in the conversation with the two Actors it just received for starting the conversation
 5. A strongly typed dictionary is created containing the request type, the actors and the context:
- ```json
+ ```yaml
  {
     mantella_request_type: "mantella_start_conversation",
     mantella_actors:[
@@ -112,7 +112,7 @@ endEvent
  The request is nearly identical to the `mantella_start_conversation` request earlier, but the request type is now `mantella_continue_conversation`
  This will again send along all actors in the conversation with their current stats and the context in its current state. **MantellaSoftware** will update its own context at once using these information (for example if a new chaarcter has joined the conversation)
 11. If receiving a `mantella_npc_talk` reply, the reply will also contain the information needed to play it. The dictionary received looks like this:
- ```json
+ ```JSON
  {
     mantella_request_type: "mantella_npc_talk",
     mantella_npc_talk:{
