@@ -118,7 +118,7 @@ endEvent
     mantella_npc_talk: {
         mantella_actor_speaker: "Lydia",
         mantella_actor_line_to_speak: "A flower? Really?",
-        mantella_actor_voice_file: "Mantellaxxxx.wav", // <- This is not used at the moment
+        mantella_actor_voice_file: "Mantellaxxxx.wav",
         mantella_actor_line_duration: 1.7,
         mantella_actor_actions: [
             "Offend", "Follow"
