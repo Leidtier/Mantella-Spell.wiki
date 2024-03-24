@@ -15,7 +15,7 @@ This is a higher level overview of the changes to MantellaSpell for using HTTP t
 
 This is still a slightly larger script with ca. 400 lines split into smaller functions that should be good to digest.
 The central part for a conversation is now a Quest:
-- The Quest started if a conversation is started
+- The Quest is started if a conversation is started
 - The Quest is being stopped if the conversation end
 - To check if a conversation is currently running, simply checking if it `IsRunning()` of the Quest should be enough:
  ```cpp
