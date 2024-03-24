@@ -86,12 +86,12 @@ endEvent
     mantella_context:{
         mantella_location: "Skyrim" // <- Not sending empty strings anymore. I felt it should be the duty of the client to provide correct values to the server
         mantella_time: 1234 // <- Or however that actually comes out of the game
-        KEY_CONTEXT_INGAMEEVENTS:[
+        mantella_ingame_events: [
             "Lydia sat down on a bench",
             "The player picked up a purple mountain flower",
             "The player gifted Lydia a purple mountain flower"
         ],
-        custom_context_values:[
+        custom_context_values: [
             // other mods or games can put additional values here Skyrim does not use it
             // Fallout4 should put the position of the player character here, because that would be needed even if the character is not participating in the conversation
         ]
