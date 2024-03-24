@@ -133,8 +133,9 @@ endEvent
  - `mantella_player_input: "Oh Lydia, I didn't mean to offend you, I'm sorry."`
  - All current actors in the conversation with their current stats
  - Current context
+
  If voice input, it will send a request to the server to start a STT and display the "*Listening...*" message
-13. If receiving a `mantella_tts` this will also contain the transcribe of the voice input. This transcrivbe is then used like text input in step 12.
+13. If receiving a `mantella_tts` this will also contain the transcribe of the voice input. This transcrivbe is then used like text input in step 
 14. If receiving `mantella_end_conversation` the `MantellaConversation` quest will be stopped.
 
 ## `MantellaEffectScript`
