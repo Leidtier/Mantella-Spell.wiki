@@ -126,7 +126,7 @@ endEvent
     }
  }
  ```
- `MantellaConversation` will then trigger all Actions in the received list, make the NPC speak their line, wait for the duration of the audio and then issue a new `ContinueConversation` request to the server
+ `MantellaConversation` will then trigger all Actions in the received list, make the NPC speak their line, wait for the duration of the audio and then issue a new `ContinueConversation` request to the server  
 12. If receiving a `mantella_player_talk`, `MantellaSpell` will decide on the spot if it should use text or voice input.
  - If text input, it will unlock the text input box for the player. Once a text input is entered, a new request is sent to the server that contains:
   - `mantella_request_type: "mantella_player_input"`
